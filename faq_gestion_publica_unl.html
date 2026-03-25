@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — Maestría en Gestión Pública | UNL</title>
+<meta name="description" content="Preguntas frecuentes sobre la Maestría en Gestión Pública con mención en Compras Públicas de la Universidad Nacional de Loja.">
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --navy:#003366;
+  --navy-dark:#001f45;
+  --navy-mid:#1a4d8a;
+  --gold:#b8860b;
+  --gold-light:#d4a820;
+  --gold-pale:#fdf6e3;
+  --cream:#f8f7f4;
+  --white:#ffffff;
+  --text:#1c1c2e;
+  --text-muted:#5a5a72;
+  --border:#dcd8cc;
+  --border-light:#edeae2;
+  --green:#1a6b3c;
+  --open-bg:#f0f4fa;
+}
+html{scroll-behavior:smooth;}
+body{font-family:'Source Sans 3',sans-serif;background:var(--cream);color:var(--text);min-height:100vh;line-height:1.6;}
+
+/* ── TOP BAR ── */
+.topbar{background:var(--navy-dark);padding:8px 32px;display:flex;align-items:center;justify-content:space-between;}
+.topbar-left{font-size:12px;color:#8aa8cc;letter-spacing:0.04em;}
+.topbar-right{font-size:12px;color:#8aa8cc;}
+.topbar-right a{color:var(--gold-light);text-decoration:none;}
+.topbar-right a:hover{text-decoration:underline;}
+
+/* ── HEADER ── */
+.site-header{background:var(--navy);border-bottom:3px solid var(--gold);}
+.header-inner{max-width:1100px;margin:0 auto;padding:24px 32px;display:flex;align-items:center;gap:20px;}
+.logo-badge{width:56px;height:56px;background:var(--white);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Merriweather',serif;font-size:16px;font-weight:700;color:var(--navy);border:2px solid var(--gold);}
+.header-text{}
+.header-univ{font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-light);margin-bottom:3px;}
+.header-program{font-family:'Merriweather',serif;font-size:18px;font-weight:700;color:var(--white);line-height:1.2;}
+.header-mention{font-size:13px;color:#a8bcd8;margin-top:2px;}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(135deg,var(--navy-dark) 0%,var(--navy-mid) 100%);padding:60px 32px 80px;text-align:center;position:relative;overflow:hidden;}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--gold-light),var(--gold));}
+.hero-kicker{display:inline-block;font-size:11px;font-weight:600;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold-light);border:1px solid #b8860b55;padding:5px 18px;border-radius:2px;margin-bottom:20px;}
+.hero h1{font-family:'Merriweather',serif;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:700;color:var(--white);line-height:1.2;margin-bottom:14px;}
+.hero h1 em{color:var(--gold-light);font-style:normal;}
+.hero p{font-size:16px;font-weight:300;color:#b0c4de;max-width:560px;margin:0 auto 40px;line-height:1.7;}
+.hero-stats{display:inline-flex;gap:0;background:#ffffff0d;border:1px solid #ffffff18;border-radius:4px;overflow:hidden;}
+.stat-item{padding:16px 28px;text-align:center;border-right:1px solid #ffffff14;}
+.stat-item:last-child{border-right:none;}
+.stat-num{font-family:'Merriweather',serif;font-size:26px;font-weight:700;color:var(--gold-light);display:block;}
+.stat-label{font-size:11px;color:#8aa8cc;text-transform:uppercase;letter-spacing:0.08em;}
+
+/* ── SEARCH ── */
+.search-section{max-width:680px;margin:-28px auto 0;padding:0 24px;position:relative;z-index:10;}
+.search-card{background:var(--white);border:1.5px solid var(--border);border-radius:4px;display:flex;align-items:center;padding:0 18px;box-shadow:0 8px 32px rgba(0,51,102,0.15);transition:border-color 0.2s;}
+.search-card:focus-within{border-color:var(--navy-mid);}
+.search-icon{color:#aaa;font-size:18px;margin-right:12px;flex-shrink:0;}
+.search-card input{flex:1;border:none;outline:none;font-family:'Source Sans 3',sans-serif;font-size:15px;padding:18px 0;background:transparent;color:var(--text);}
+.search-card input::placeholder{color:#bbb;}
+#clearBtn{background:none;border:none;cursor:pointer;color:#ccc;font-size:16px;padding:4px 0 4px 8px;display:none;transition:color 0.15s;}
+#clearBtn:hover{color:var(--text);}
+
+/* ── MAIN ── */
+.main{max-width:1000px;margin:0 auto;padding:48px 24px 80px;}
+
+/* ── FILTERS ── */
+.filter-label{font-size:12px;font-weight:600;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:10px;}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px;}
+.filter-btn{font-family:'Source Sans 3',sans-serif;font-size:13px;font-weight:400;padding:7px 16px;border-radius:2px;border:1px solid var(--border);background:var(--white);color:var(--text-muted);cursor:pointer;transition:all 0.18s;display:flex;align-items:center;gap:6px;}
+.filter-btn:hover{border-color:var(--navy);color:var(--navy);}
+.filter-btn.active{background:var(--navy);border-color:var(--navy);color:var(--white);}
+.filter-btn .count{font-size:11px;padding:1px 7px;border-radius:10px;background:rgba(255,255,255,0.2);color:inherit;}
+.filter-btn:not(.active) .count{background:var(--border-light);color:var(--text-muted);}
+
+/* ── RESULTS BAR ── */
+.results-bar{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px;padding-bottom:12px;border-bottom:1px solid var(--border-light);}
+.results-text{font-size:13px;color:var(--text-muted);}
+.results-text strong{color:var(--text);}
+.expand-all{background:none;border:1px solid var(--border);border-radius:2px;font-family:'Source Sans 3',sans-serif;font-size:12px;color:var(--text-muted);padding:5px 14px;cursor:pointer;transition:all 0.15s;}
+.expand-all:hover{border-color:var(--navy);color:var(--navy);}
+
+/* ── NO RESULTS ── */
+#noResults{display:none;text-align:center;padding:72px 0;}
+#noResults .nr-icon{font-size:48px;margin-bottom:16px;opacity:.5;}
+#noResults p{color:var(--text-muted);font-size:15px;line-height:1.7;}
+
+/* ── CATEGORY SECTION ── */
+.cat-section{margin-bottom:36px;}
+.cat-header{display:flex;align-items:center;gap:12px;margin-bottom:14px;padding:10px 16px;background:var(--navy);border-radius:2px;}
+.cat-icon{font-size:16px;flex-shrink:0;}
+.cat-name{font-family:'Merriweather',serif;font-size:14px;font-weight:700;color:var(--white);letter-spacing:0.02em;}
+.cat-badge{margin-left:auto;background:rgba(255,255,255,0.15);color:#c8d8ec;font-size:11px;padding:2px 10px;border-radius:10px;white-space:nowrap;}
+
+/* ── FAQ ITEM ── */
+.faq-item{background:var(--white);border:1px solid var(--border);border-left:3px solid transparent;margin-bottom:6px;transition:border-color 0.2s,box-shadow 0.2s;}
+.faq-item:hover{border-color:var(--border);border-left-color:var(--gold);}
+.faq-item.open{border-left-color:var(--navy);box-shadow:0 2px 12px rgba(0,51,102,0.08);}
+.faq-q{width:100%;background:none;border:none;cursor:pointer;padding:16px 20px;display:flex;align-items:flex-start;gap:14px;text-align:left;font-family:'Source Sans 3',sans-serif;transition:background 0.15s;}
+.faq-item.open .faq-q{background:var(--open-bg);}
+.faq-num{font-size:11px;font-weight:600;color:var(--gold);min-width:26px;flex-shrink:0;padding-top:2px;font-family:'Merriweather',serif;}
+.faq-q-text{flex:1;font-size:15px;font-weight:500;color:var(--text);line-height:1.5;}
+.faq-chevron{flex-shrink:0;width:24px;height:24px;border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;color:var(--text-muted);transition:transform 0.28s,background 0.2s,border-color 0.2s;margin-top:1px;}
+.faq-item.open .faq-chevron{transform:rotate(180deg);background:var(--navy);border-color:var(--navy);color:var(--white);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height 0.35s ease;}
+.faq-item.open .faq-a{max-height:800px;}
+.faq-a-inner{padding:16px 20px 20px 60px;font-size:14px;line-height:1.8;color:var(--text-muted);border-top:1px solid var(--border-light);}
+.faq-a-inner ul{margin:8px 0 8px 16px;}
+.faq-a-inner li{margin-bottom:6px;}
+.faq-a-inner .highlight-box{background:var(--gold-pale);border-left:3px solid var(--gold);padding:10px 14px;border-radius:0 2px 2px 0;margin-top:10px;font-size:13px;color:#5a4010;}
+
+mark{background:#fde89a;color:var(--navy-dark);border-radius:2px;padding:0 2px;}
+
+/* ── INFO BANNER ── */
+.info-banner{background:var(--navy-dark);color:var(--white);border-radius:4px;padding:20px 24px;margin-bottom:32px;display:flex;align-items:flex-start;gap:16px;}
+.info-banner .ib-icon{font-size:22px;flex-shrink:0;margin-top:2px;}
+.info-banner h3{font-family:'Merriweather',serif;font-size:14px;font-weight:700;margin-bottom:4px;}
+.info-banner p{font-size:13px;color:#a8bcd8;line-height:1.6;}
+.info-banner a{color:var(--gold-light);}
+
+/* ── FOOTER ── */
+footer{background:var(--navy-dark);color:#7a8aaa;text-align:center;padding:28px 24px;font-size:13px;border-top:3px solid var(--gold);}
+footer strong{color:var(--white);}
+
+@media(max-width:640px){
+  .topbar{display:none;}
+  .header-inner{padding:16px 20px;}
+  .hero{padding:40px 20px 72px;}
+  .hero-stats{flex-direction:column;border-radius:4px;}
+  .stat-item{border-right:none;border-bottom:1px solid #ffffff14;padding:12px 24px;}
+  .stat-item:last-child{border-bottom:none;}
+  .faq-a-inner{padding-left:20px;}
+  .main{padding:32px 16px 60px;}
+}
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <span class="topbar-left">Universidad Nacional de Loja — Posgrado</span>
+  <span class="topbar-right">¿Más info? <a href="mailto:posgrado@unl.edu.ec">posgrado@unl.edu.ec</a></span>
+</div>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="header-inner">
+    <div class="logo-badge">UNL</div>
+    <div class="header-text">
+      <div class="header-univ">Universidad Nacional de Loja</div>
+      <div class="header-program">Maestría en Gestión Pública</div>
+      <div class="header-mention">Mención en Compras Públicas · Modalidad 100% en línea</div>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-kicker">Centro de Información Académica</div>
+  <h1>Preguntas <em>Frecuentes</em></h1>
+  <p>Encuentra respuestas detalladas sobre admisión, plan de estudios, costos, titulación y todo lo que necesitas saber del programa.</p>
+  <div class="hero-stats">
+    <div class="stat-item">
+      <span class="stat-num" id="totalStat">55</span>
+      <span class="stat-label">Preguntas</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">9</span>
+      <span class="stat-label">Categorías</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">8</span>
+      <span class="stat-label">Meses duración</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-num">100%</span>
+      <span class="stat-label">En línea</span>
+    </div>
+  </div>
+</section>
+
+<!-- SEARCH -->
+<div class="search-section">
+  <div class="search-card">
+    <span class="search-icon">🔍</span>
+    <input type="text" id="searchInput" placeholder="Busca por tema, materia, costo, requisito…" autocomplete="off">
+    <button id="clearBtn" onclick="clearSearch()">✕</button>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- INFO BANNER -->
+  <div class="info-banner">
+    <div class="ib-icon">📌</div>
+    <div>
+      <h3>Proceso de admisión abierto — 2025</h3>
+      <p>PAO 1: 6 de mayo al 23 de agosto · PAO 2: 2 de septiembre al 20 de diciembre · Para más información escríbenos a <a href="mailto:posgrado@unl.edu.ec">posgrado@unl.edu.ec</a></p>
+    </div>
+  </div>
+
+  <!-- FILTER LABEL -->
+  <div class="filter-label">Filtrar por categoría</div>
+  <div class="filters" id="filters"></div>
+
+  <!-- RESULTS BAR -->
+  <div class="results-bar">
+    <span class="results-text" id="resultsText"></span>
+    <button class="expand-all" id="expandAllBtn" onclick="toggleAll()">Expandir todo</button>
+  </div>
+
+  <!-- NO RESULTS -->
+  <div id="noResults">
+    <div class="nr-icon">🔎</div>
+    <p>No se encontraron preguntas con ese término.<br>Intenta con otras palabras clave.</p>
+  </div>
+
+  <!-- FAQ CONTAINER -->
+  <div id="faqContainer"></div>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <strong>Universidad Nacional de Loja</strong> — Maestría en Gestión Pública con mención en Compras Públicas<br>
+  <span style="font-size:12px;margin-top:6px;display:block;">Modalidad 100% en línea · 1440 horas · 2 periodos académicos · Plataforma ELSA Posgrado UNL</span>
+</footer>
+
+<script>
+const DATA = [
+  {
+    cat: "Información General",
+    icon: "🎓",
+    items: [
+      { id:"P1", q:"¿Qué es la Maestría en Gestión Pública con mención en Compras Públicas?", a:"Es un programa de posgrado orientado a fortalecer competencias para la gestión eficiente, transparente y estratégica de los recursos públicos, con énfasis en la contratación pública y la optimización del uso de fondos estatales." },
+      { id:"P2", q:"¿Cuál es el enfoque principal del programa?", a:"El programa se enfoca en la planificación, ejecución y control de la gestión pública, así como en el diseño y manejo de procesos de contratación pública, promoviendo transparencia y eficiencia institucional." },
+      { id:"P3", q:"¿Qué título otorga la maestría?", a:"Otorga el título de <strong>Magíster en Gestión Pública con mención en Compras Públicas</strong>." },
+      { id:"P4", q:"¿Cuál es la modalidad del programa?", a:"Es un programa <strong>100% en línea</strong>, lo que permite flexibilidad para profesionales en ejercicio que deseen formarse sin interrumpir su actividad laboral." },
+      { id:"P5", q:"¿Cuánto dura la maestría?", a:"Tiene una duración de <strong>2 periodos académicos (8 meses)</strong>." },
+      { id:"P6", q:"¿Cuántas horas tiene el programa?", a:"El programa tiene un total de <strong>1440 horas académicas</strong>, distribuidas entre docencia, trabajo práctico y aprendizaje autónomo." },
+      { id:"P7", q:"¿Cómo se distribuyen los periodos académicos?", a:"<ul><li><strong>PAO 1:</strong> 6 de mayo al 23 de agosto</li><li><strong>PAO 2:</strong> 2 de septiembre al 20 de diciembre</li></ul>" },
+      { id:"P12", q:"¿A quién está dirigida la maestría?", a:"A profesionales de áreas <strong>sociales, económicas, políticas y jurídicas</strong> interesados en la gestión pública y la contratación estatal. Se busca a personas comprometidas con la transparencia y la eficiencia en el uso de los recursos del Estado." }
+    ]
+  },
+  {
+    cat: "Costos y Descuentos",
+    icon: "💰",
+    items: [
+      { id:"P8", q:"¿Cuál es el costo total del programa?", a:"La inversión total referencial es de <strong>$3.500</strong>, incluyendo matrícula y arancel." },
+      { id:"P9", q:"¿Cuánto cuesta la matrícula?", a:"La matrícula tiene un costo de <strong>$250</strong>." },
+      { id:"P10", q:"¿Qué descuentos existen y cuánto se paga finalmente?", a:"Existen tres niveles de descuento según el perfil del estudiante y la forma de pago:<ul><li><strong>12% de descuento</strong> — Exalumnos UNL, funcionarios UNL o convenios + pago en efectivo/transferencia → Valor final: <strong>$2.860</strong> (ahorro $390)</li><li><strong>10% de descuento</strong> — Público en general con pago en efectivo/transferencia → Valor final: <strong>$2.925</strong> (ahorro $325)</li><li><strong>5% de descuento</strong> — Pago con tarjeta de crédito → Valor final: <strong>$3.087,50</strong> (ahorro $162,50)</li></ul><div class='highlight-box'>⚠️ Los descuentos no son acumulables. Se aplica el mayor descuento al que aplique el estudiante.</div>" },
+      { id:"P11", q:"¿De qué dependen los descuentos?", a:"Dependen de dos factores:<ul><li><strong>Vínculo con la universidad:</strong> ser exalumno UNL, funcionario activo o pertenecer a una institución con convenio.</li><li><strong>Medio de pago:</strong> efectivo o transferencia bancaria obtiene mayor descuento que tarjeta de crédito.</li></ul>" }
+    ]
+  },
+  {
+    cat: "Plan de Estudios",
+    icon: "📚",
+    items: [
+      { id:"P13", q:"¿Cuántas asignaturas tiene el programa?", a:"El programa está compuesto por <strong>12 asignaturas</strong> distribuidas en dos periodos académicos." },
+      { id:"P14", q:"¿Cuáles son las materias del primer periodo (PAO 1)?", a:"<ul><li>Gobernanza y Gestión de la Calidad</li><li>Economía del Sector Público</li><li>Planificación Estratégica del Sector Público</li><li>Marco Legal de las Compras Públicas</li><li>Procesos de Contratación Pública</li><li>Metodología de la Investigación</li><li>Trabajo de Titulación I</li></ul>" },
+      { id:"P15", q:"¿Cuáles son las materias del segundo periodo (PAO 2)?", a:"<ul><li>Gestión de las Finanzas Públicas</li><li>Gestión de las Políticas Públicas</li><li>Gestión de la Contratación Pública</li><li>Control de la Gestión Pública</li><li>Trabajo de Titulación II</li></ul>" },
+      { id:"P17", q:"¿Cómo se distribuyen las horas por componentes?", a:"El programa organiza su carga horaria en tres componentes:<ul><li><strong>Docencia:</strong> 33,3%</li><li><strong>Aprendizaje Práctico:</strong> 26,7%</li><li><strong>Aprendizaje Autónomo:</strong> 40%</li></ul>" },
+      { id:"P18", q:"¿Qué peso tiene la titulación dentro del programa?", a:"La titulación representa el <strong>30% del total de horas (432 horas)</strong>, distribuidas entre las asignaturas Trabajo de Titulación I y II." },
+      { id:"P20", q:"¿Cómo se organiza el aprendizaje?", a:"En tres componentes integrados: contacto con el docente (clases en línea sincrónicas y asincrónicas), aprendizaje práctico (ejercicios aplicados) y aprendizaje autónomo (lecturas, investigación, tareas independientes)." },
+      { id:"P21", q:"¿Las materias tienen enfoque teórico o práctico?", a:"Tienen un <strong>enfoque mixto</strong>, con énfasis aplicado a la gestión pública real. Se combinan fundamentos teóricos con casos prácticos y ejercicios orientados a la resolución de problemas del sector público." },
+      { id:"P22", q:"¿Qué tipo de formación ofrece el programa?", a:"Formación académica con proyección profesional, que integra conocimiento teórico riguroso con habilidades aplicables directamente al ejercicio de la función pública y la contratación estatal." }
+    ]
+  },
+  {
+    cat: "Contenidos Académicos",
+    icon: "📖",
+    items: [
+      { id:"P23", q:"¿Qué áreas temáticas cubre la maestría?", a:"La maestría cubre seis grandes áreas: <strong>gobernanza, economía pública, planificación estratégica, contratación pública, políticas públicas y control estatal</strong>, articuladas para brindar una visión integral de la administración pública." },
+      { id:"P24", q:"¿Se abordan temas de gobierno abierto?", a:"Sí. Los principios de gobierno abierto, transparencia y rendición de cuentas están presentes especialmente en las asignaturas de <strong>Gobernanza y Gestión de la Calidad</strong> y <strong>Control de la Gestión Pública</strong>." },
+      { id:"P25", q:"¿Se estudia normativa ecuatoriana de contratación pública?", a:"Sí. Se estudia en profundidad la <strong>Ley Orgánica del Sistema Nacional de Contratación Pública (LOSNCP)</strong> y las regulaciones del <strong>SERCOP</strong>, incluyendo procedimientos, herramientas del sistema y jurisprudencia aplicable." },
+      { id:"P26", q:"¿Qué enfoque tiene la asignatura de Economía del Sector Público?", a:"Aborda el análisis de los recursos del Estado, las políticas económicas públicas, la regulación estatal y los instrumentos de financiamiento y gasto público, con orientación hacia la toma de decisiones presupuestarias y fiscales." },
+      { id:"P27", q:"¿Se trabaja planificación estratégica?", a:"Sí. La asignatura <strong>Planificación Estratégica del Sector Público</strong> aborda metodologías y herramientas para la formulación de planes institucionales, territoriales y de desarrollo, aplicados al contexto del Estado ecuatoriano." },
+      { id:"P28", q:"¿Se estudia el control de la gestión pública?", a:"Sí. La asignatura <strong>Control de la Gestión Pública</strong> está enfocada en la evaluación de resultados institucionales, auditoría de gestión, indicadores de desempeño y mecanismos de transparencia y rendición de cuentas." },
+      { id:"P29", q:"¿Se incluyen metodologías de investigación?", a:"Sí. Existe una asignatura dedicada: <strong>Metodología de la Investigación</strong>, que proporciona las herramientas necesarias para diseñar y ejecutar proyectos de investigación aplicada en el ámbito de la gestión pública." },
+      { id:"P30", q:"¿Se abordan procesos reales de contratación?", a:"Sí. Las asignaturas <strong>Procesos de Contratación Pública</strong> y <strong>Gestión de la Contratación Pública</strong> trabajan con casos reales, simulaciones y aplicación directa del sistema de compras del Estado, con enfoque práctico y normativo." }
+    ]
+  },
+  {
+    cat: "Investigación y Titulación",
+    icon: "🔬",
+    items: [
+      { id:"P31", q:"¿Qué modalidades de titulación existen?", a:"El programa contempla dos modalidades:<ul><li><strong>Trabajo de Integración Curricular (tesis)</strong></li><li><strong>Artículo científico</strong></li></ul>Ambas deben estar relacionadas con problemas reales del sector público y la contratación estatal." },
+      { id:"P32", q:"¿Es obligatoria la titulación?", a:"Sí. La titulación es un <strong>requisito indispensable</strong> para obtener el título de Magíster. No existe opción de graduarse sin completar y sustentar el trabajo de titulación." },
+      { id:"P33", q:"¿Cómo se desarrolla el proceso de titulación?", a:"A través de dos asignaturas estructuradas:<ul><li><strong>Trabajo de Titulación I</strong> (PAO 1): Diseño del proyecto de investigación.</li><li><strong>Trabajo de Titulación II</strong> (PAO 2): Ejecución, redacción final y sustentación ante tribunal.</li></ul>" },
+      { id:"P34", q:"¿Qué se hace específicamente en Trabajo de Titulación I?", a:"En esta etapa el estudiante define el problema de investigación, construye el marco teórico, plantea los objetivos, justifica la relevancia del tema y establece la metodología a seguir. Al final del periodo debe presentar el anteproyecto aprobado." },
+      { id:"P35", q:"¿Qué se hace específicamente en Trabajo de Titulación II?", a:"El estudiante ejecuta la investigación según el plan aprobado, recolecta y analiza datos, redacta el informe final y lo presenta ante el tribunal evaluador en la sustentación pública." },
+      { id:"P36", q:"¿Qué tipo de temas se pueden investigar?", a:"Se investigan <strong>problemas reales del sector público y la contratación estatal</strong>: ineficiencias en procesos de compras, análisis de normativa, evaluación de políticas públicas, transparencia institucional, entre otros." },
+      { id:"P37", q:"¿Se puede publicar el trabajo final?", a:"Sí, en el caso de optar por la modalidad de <strong>artículo científico</strong>. La institución brinda orientación para la postulación a revistas académicas nacionales e internacionales." },
+      { id:"P38", q:"¿Qué enfoque tiene la investigación en el programa?", a:"Enfoque <strong>aplicado y orientado a la solución de problemas públicos</strong>. Se privilegia la investigación que genere propuestas concretas, mejoras de procesos o políticas basadas en evidencia para el sector estatal." }
+    ]
+  },
+  {
+    cat: "Evaluación",
+    icon: "📊",
+    items: [
+      { id:"P39", q:"¿Cómo se evalúan las materias?", a:"La evaluación combina actividades a lo largo del periodo: participación en sesiones en línea, entrega de trabajos y tareas, proyectos aplicados y evaluaciones escritas. La modalidad en línea utiliza la plataforma ELSA Posgrado UNL para gestionar todos los recursos y entregas." },
+      { id:"P40", q:"¿Qué se requiere para aprobar una asignatura?", a:"Se requiere cumplir con las actividades académicas establecidas en el syllabus de cada materia, alcanzar la nota mínima aprobatoria y cumplir con los porcentajes de participación exigidos en la modalidad en línea." },
+      { id:"P41", q:"¿Qué pasa si se reprueba una materia?", a:"El estudiante debe consultar con la coordinación del programa las alternativas disponibles conforme al reglamento institucional, que puede incluir períodos de recuperación o segunda matrícula." },
+      { id:"P42", q:"¿Se requiere asistencia obligatoria en la modalidad en línea?", a:"En la modalidad 100% en línea la participación activa en las actividades sincrónicas y asincrónicas es fundamental. Se recomienda revisar el reglamento específico del programa para los criterios de participación mínima requerida." }
+    ]
+  },
+  {
+    cat: "Requisitos y Admisión",
+    icon: "📋",
+    items: [
+      { id:"P43", q:"¿Cuáles son los requisitos de ingreso al programa?", a:"Para postular se debe presentar:<ul><li>Solicitud de admisión dirigida al Decano (Dr. Mario Enrique Sánchez Armijos)</li><li>Cédula de identidad o pasaporte vigente</li><li>Título de tercer nivel registrado en SENESCYT (apostillado si es extranjero)</li><li>Hoja de vida actualizada</li><li>Récord académico de pregrado</li><li>Carta de motivación</li></ul>" },
+      { id:"P44", q:"¿Se requiere que el título de pregrado esté registrado?", a:"Sí. El título debe estar <strong>registrado en el SENESCYT</strong> (Secretaría de Educación Superior, Ciencia, Tecnología e Innovación). Sin este registro no se puede completar el proceso de admisión." },
+      { id:"P45", q:"¿Se aceptan títulos obtenidos en el extranjero?", a:"Sí. Los títulos extranjeros son aceptados, siempre que cuenten con <strong>apostilla o legalización consular</strong>, según corresponda al país de origen del documento." },
+      { id:"P46", q:"¿Hay un proceso formal de admisión?", a:"Sí. El proceso inicia con una <strong>solicitud formal dirigida al Decano</strong> de la facultad correspondiente, acompañada de todos los documentos requeridos. El Comité Académico revisa y aprueba la admisión." }
+    ]
+  },
+  {
+    cat: "Plataforma y Recursos",
+    icon: "💻",
+    items: [
+      { id:"P48", q:"¿Qué tipo de recursos académicos se utilizan?", a:"El programa utiliza clases en línea (sincrónicas y asincrónicas), materiales de investigación, lecturas académicas especializadas y trabajo autónomo guiado. Todo gestionado desde la plataforma institucional." },
+      { id:"P49", q:"¿A qué plataforma tecnológica tienen acceso los estudiantes?", a:"Los estudiantes acceden a la <strong>plataforma ELSA Posgrado UNL</strong>, el entorno virtual de aprendizaje de la Universidad Nacional de Loja, donde se gestionan contenidos académicos, comunicación con docentes, entrega de actividades y apoyo educativo." },
+      { id:"P54", q:"¿Se obtiene alguna certificación adicional al título de Magíster?", a:"Sí. El programa incluye la preparación para obtener la <strong>certificación como operador del SERCOP</strong> (Servicio Nacional de Contratación Pública), lo que representa una ventaja competitiva directa en el ejercicio profesional en el sector público." }
+    ]
+  },
+  {
+    cat: "Aplicación Profesional",
+    icon: "🚀",
+    items: [
+      { id:"P55", q:"¿El programa tiene enfoque práctico?", a:"Sí. El programa está orientado a <strong>resolver problemas reales del sector público</strong>. Las asignaturas combinan teoría con ejercicios aplicados, análisis de casos reales y proyectos que los estudiantes pueden implementar en sus propios entornos laborales." },
+      { id:"PA1", q:"¿Qué cargos o funciones puede desempeñar un egresado del programa?", a:"El egresado está preparado para ejercer como: analista o director de compras públicas, asesor en contratación estatal, auditor de gestión pública, planificador institucional, consultor en transparencia y control, o docente universitario en áreas de administración pública." },
+      { id:"PA2", q:"¿En qué instituciones puede trabajar un egresado?", a:"En instituciones del Estado (ministerios, GADs, hospitales públicos, universidades públicas, empresas estatales), organismos de control (Contraloría, SERCOP), consultoras especializadas en el sector público y organismos internacionales de cooperación." },
+      { id:"PA3", q:"¿La certificación de operador SERCOP tiene vigencia?", a:"La certificación del SERCOP es un requisito legal para operar el sistema de compras públicas en Ecuador. El programa prepara al estudiante para obtenerla, lo que facilita su desempeño inmediato en instituciones del Estado." },
+      { id:"PA4", q:"¿El título habilitará para ejercer docencia universitaria?", a:"Sí. El título de Magíster es el nivel mínimo exigido por la Ley Orgánica de Educación Superior (LOES) para ejercer como docente en instituciones de educación superior en Ecuador." },
+      { id:"PA5", q:"¿Se puede continuar estudios de doctorado después de esta maestría?", a:"Sí. El título de Magíster es el requisito habitual de acceso a programas doctorales. La UNL y otras universidades reconocen los créditos y la trayectoria investigativa acumulada en la maestría para procesos de admisión doctoral." }
+    ]
+  }
+];
+
+let activeFilter = 'all';
+let searchTerm = '';
+let allExpanded = false;
+
+function buildFilters() {
+  const wrap = document.getElementById('filters');
+  const total = DATA.reduce((s,c)=>s+c.items.length,0);
+  let html = `<button class="filter-btn active" onclick="setFilter('all')" data-f="all">Todas <span class="count">${total}</span></button>`;
+  DATA.forEach(c=>{
+    html += `<button class="filter-btn" onclick="setFilter('${c.cat}')" data-f="${c.cat}">${c.icon} ${c.cat} <span class="count">${c.items.length}</span></button>`;
+  });
+  wrap.innerHTML = html;
+}
+
+function setFilter(f){
+  activeFilter = f;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.toggle('active',b.dataset.f===f));
+  render();
+}
+
+function hl(txt,term){
+  if(!term) return txt;
+  const re = new RegExp(`(${term.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`, 'gi');
+  return txt.replace(re,'<mark>$1</mark>');
+}
+
+function render(){
+  const container = document.getElementById('faqContainer');
+  const noRes = document.getElementById('noResults');
+  const resText = document.getElementById('resultsText');
+  const term = searchTerm.toLowerCase().trim();
+  let shown = 0; let html = '';
+
+  DATA.forEach(cat=>{
+    if(activeFilter!=='all' && activeFilter!==cat.cat) return;
+    const items = cat.items.filter(it=>{
+      if(!term) return true;
+      const clean = it.q+' '+it.a.replace(/<[^>]+>/g,' ');
+      return clean.toLowerCase().includes(term);
+    });
+    if(!items.length) return;
+    shown += items.length;
+    html += `<div class="cat-section">
+      <div class="cat-header">
+        <span class="cat-icon">${cat.icon}</span>
+        <span class="cat-name">${cat.cat}</span>
+        <span class="cat-badge">${items.length} pregunta${items.length!==1?'s':''}</span>
+      </div>`;
+    items.forEach((it,idx)=>{
+      const uid = `faq-${cat.cat.replace(/\s+/g,'-')}-${idx}`;
+      const num = it.id;
+      const qHl = hl(it.q, term);
+      const aHl = hl(it.a, term);
+      html += `<div class="faq-item" id="${uid}">
+        <button class="faq-q" onclick="toggle('${uid}')">
+          <span class="faq-num">${num}</span>
+          <span class="faq-q-text">${qHl}</span>
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a"><div class="faq-a-inner">${aHl}</div></div>
+      </div>`;
+    });
+    html += `</div>`;
+  });
+
+  container.innerHTML = html;
+  const total = DATA.reduce((s,c)=>s+c.items.length,0);
+  document.getElementById('totalStat').textContent = total;
+
+  if(!shown){
+    noRes.style.display='block';
+    resText.innerHTML='';
+  } else {
+    noRes.style.display='none';
+    resText.innerHTML = (term||activeFilter!=='all')
+      ? `Mostrando <strong>${shown}</strong> de <strong>${total}</strong> preguntas`
+      : `<strong>${total}</strong> preguntas disponibles`;
+  }
+}
+
+function toggle(id){
+  const el = document.getElementById(id);
+  const wasOpen = el.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(e=>e.classList.remove('open'));
+  if(!wasOpen) el.classList.add('open');
+}
+
+function toggleAll(){
+  const items = document.querySelectorAll('.faq-item');
+  allExpanded = !allExpanded;
+  items.forEach(el=>{ allExpanded ? el.classList.add('open') : el.classList.remove('open'); });
+  document.getElementById('expandAllBtn').textContent = allExpanded ? 'Colapsar todo' : 'Expandir todo';
+}
+
+function clearSearch(){
+  document.getElementById('searchInput').value='';
+  searchTerm='';
+  document.getElementById('clearBtn').style.display='none';
+  render();
+}
+
+document.getElementById('searchInput').addEventListener('input',function(){
+  searchTerm=this.value;
+  document.getElementById('clearBtn').style.display=this.value?'block':'none';
+  render();
+});
+
+buildFilters();
+render();
+</script>
+</body>
+</html>
